@@ -1,0 +1,161 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #0e1117;
+    color: #eaeaea;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+      background: #0e1117 url('https://www.transparenttextures.com/patterns/dark-mosaic.png');
+    background-size: 200px;
+}
+
+#weather-container {
+    background: rgba(255, 255, 255, 0.04);
+    backdrop-filter: blur(16px) saturate(180%);
+    -webkit-backdrop-filter: blur(16px) saturate(180%);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+    padding: 32px 24px;
+    max-width: 400px;
+    width: 100%;
+    text-align: center;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #f0f0f0;
+    letter-spacing: 0.5px;
+    margin-bottom: 16px;
+}   
+
+h2::after {
+    content: '';
+    display: block;
+    width: 50px;
+    height: 2px;
+    margin: 10px auto 0;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 1px;
+}   
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    color: #fff;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}   
+
+input::placeholder {
+    color: #999;
+}
+
+input:focus {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    outline: none;
+}   
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    color: #fff;
+    font-weight: 500;
+    border-radius: 12px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}   
+
+button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+#weather-icon {
+    width: 120px;
+    height: 120px;
+    margin: 24px auto 10px;
+    display: none;
+    filter: brightness(1.1);
+    animation: float 4s ease-in-out infinite;
+}   
+
+#temp-div p {
+    font-size: 50px;
+    font-weight: 600;
+    color: #fafafa;
+    margin: 12px 0;
+}   
+
+#weather-info {
+    font-size: 16px;
+    color: #bbb;
+    margin-bottom: 20px;
+}   
+
+#hourly-forecast {
+    display: flex;
+    overflow-x: auto;
+    padding: 10px 0;
+    margin-top: 20px;
+    gap: 12px;
+    scrollbar-width: none;
+}   
+
+#hourly-forecast::-webkit-scrollbar {
+    display: none;
+}
+
+.hourly-item {
+    flex: 0 0 auto;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 10px;
+    border-radius: 12px;
+    width: 70px;
+    text-align: center;
+    font-size: 14px;
+    color: #eaeaea;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    transition: background 0.2s ease;
+}
+
+.hourly-item:hover {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.hourly-item img {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 6px;
+}
+
+#hourly-heading {
+    font-size: 17px;
+    font-weight: 500;
+    margin-top: 20px;
+    color: #ccc;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-8px); }
+}
